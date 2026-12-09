@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="image/Favicon.png" type="image/png">
+    <title>Профиль - STUM GAMES</title>
+    <link rel="stylesheet" href="vneshka_saita.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carrois+Gothic+SC&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Gothic+A1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="upi">
+        <div class="upi__container">
+            <nav class="upi__nav">
+                <a href="index.html" class="upi__logo-link">
+                    <img src="image/Icon_stum.png" alt="Логотип STUM GAMES">
+                </a>
+                <ul class="upi__list">
+                    <li class="upi__list-item"><a class="upi__list-link" href="library.html">Библиотека</a></li>
+                    <li class="upi__list-item"><a class="upi__list-link" href="Statistica.html">Статистика</a></li>
+                    <li class="upi__list-item"><a class="upi__list-link" href="Friends.html">Друзья</a></li>
+                    <li class="upi__list-item"><a class="upi__list-link" href="Profile.html">Профиль</a></li>
+                </ul>
+                <a class="upi__login" href="login.html">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile">
+        <h1>Профиль пользователя</h1>
+        
+        <div class="profile__content">
+            <!-- Блок с аватаром -->
+            <div class="profile__avatar-block">
+                <img class="profile__avatar" id="avatarPreview" src="image/avatar-default.png" alt="Аватар пользователя" onerror="this.src='https://via.placeholder.com/200x200/222222/ffffff?text=User'">
+                
+                <label for="avatarUpload" class="profile__avatar-btn">Загрузить аватар</label>
+                <input type="file" id="avatarUpload" class="profile__avatar-input" accept="image/*">
+                <p style="font-size: 12px; color: #888; text-align: center;">JPG или PNG, макс. 2 МБ</p>
+            </div>
+
+            <!-- Форма с данными -->
+            <form class="profile__form" action="#" method="POST" onsubmit="event.preventDefault(); alert('В реальном проекте здесь данные отправятся на сервер. Пока это только макет.');">
+                <div class="form-group">
+                    <label for="username">Никнейм</label>
+                    <input type="text" id="username" name="username" value="Player" placeholder="Введите ваше имя">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" value="@.com" placeholder="Введите ваш email">
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">О себе</label>
+                    <input type="text" id="bio" name="bio" value="6767" placeholder="Пару слов о себе">
+                </div>
+
+                <button type="submit" class="profile__save-btn">Сохранить изменения</button>
+            </form>
+        </div>
+
+        <!-- Блок статистики -->
+        <div class="profile__stats">
+            <h2>Моя статистика</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-item__value">12</div>
+                    <div class="stat-item__label">Игр пройдено</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-item__value">4</div>
+                    <div class="stat-item__label">В процессе</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-item__value">156</div>
+                    <div class="stat-item__label">Часов в играх</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
